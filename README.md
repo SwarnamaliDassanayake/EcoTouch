@@ -1,41 +1,31 @@
 # Echo Touch
 
-### Smart Agriculture Mobile UI Prototype
+### Smart Agriculture Mobile UI
 
-**Echo Touch** is a mobile application UI prototype developed for an academic robotics and IoT research project. It is designed to help farmers monitor and manage polyhouse cultivation environments by connecting hardware sensors, temperature controllers, and automated water pipe switches with a centralized mobile interface.
+**Echo Touch** is a mobile application UI prototype developed for a robotics and mobile academic research project [0.1.5]. It is designed for polyhouse-style cultivation areas to support real-time environmental monitoring, automated and manual water control, and crop needs identification.
 
-The project demonstrates modern mobile UI/UX design for smart agriculture, enabling real-time environmental tracking, automated irrigation scheduling, and crop requirement analysis.
+The project integrates an electronic hardware system—made up of temperature controllers, control switches, and sensors connected to a water pipe network—with a centralized Android mobile interface.
 
 ---
 
 ## Project Preview
 
-A visual preview of this project, including available UI screenshots and demonstrations, can be explored through my official portfolio website.
+A visual preview of this project, including available images and videos, can be explored through my official portfolio website.
 
-* **Portfolio:** [https://github.io](https://github.io)
-* **Projects Category:** UI/UX & Frontend Design / Mobile Applications
+* **Portfolio:** [https://swarnamalidassanayake.github.io/swarnamali-portfolio/](https://swarnamalidassanayake.github.io/swarnamali-portfolio/) 
+* **Projects Category:** UI/UX & Frontend Design / Mobile Applications 
 
-Visitors can explore the available project images and demonstrations through the Projects section of my portfolio.
-
----
-
-## How It Works
-
-An electronic hardware system—consisting of environmental sensors, temperature controllers, and electronic control switches—is integrated directly into the polyhouse water pipe network. 
-
-1. **Data Collection:** Sensors continuously monitor polyhouse conditions and send data to the system.
-2. **Real-Time Monitoring:** Farmers can view live sensor metrics and crop conditions directly through the mobile app.
-3. **Irrigation Control:** Users can configure automated watering schedules or trigger manual water control remotely as needed.
-4. **Smart Alerts:** The application evaluates basic cultivation needs based on sensor readings and sends timely notifications to the farmer when intervention is required.
+Visitors can explore the available project images and video demonstrations through the Projects section of my portfolio.
 
 ---
 
 ## Features
 
-* **Smart Irrigation Control & Scheduling** – Set automated watering schedules or manually control water pipe switches remotely based on field requirements.
-* **Crop Condition Analysis Overview** – View live environmental metrics (such as temperature and moisture levels) collected from integrated polyhouse sensors.
-* **Automated Needs Calculation** – Evaluates basic crop requirements from sensor data and alerts farmers when action is needed.
-* **Activity & Notification History Monitoring** – Tracks past irrigation cycles, system adjustments, and alert logs for efficient cultivation management.
+* **Real-Time Sensor Monitoring** – View live environmental metrics collected from integrated polyhouse sensors and temperature controllers.
+* **Smart Irrigation Control with Scheduling** – Configure automated watering schedules or trigger manual water pipe network control as needed.
+* **Crop Condition Analysis Overview** – Monitor overall crop conditions and environmental status in a clear dashboard layout.
+* **Automated Cultivation Needs Calculation** – Evaluates basic crop requirements from sensor data and notifies the farmer when intervention is needed.
+* **Activity & Notification History Monitoring** – Track past irrigation cycles, system adjustments, and alert logs for better cultivation management.
 
 ---
 
@@ -44,20 +34,25 @@ An electronic hardware system—consisting of environmental sensors, temperature
 | Technology | Purpose |
 | :--- | :--- |
 | **XML** | Mobile user interface layout design and structuring |
-| **Android SDK** | Android UI components, resource management, and application framework |
+| **Android SDK** | Android UI components, resource management, and mobile application framework |
 
 ---
 
 ## Design Philosophy
 
-Echo Touch is built around the goal of making precision agriculture accessible, intuitive, and easy to manage for farmers in polyhouse environments.
+Echo Touch is built around the idea of keeping smart polyhouse monitoring and irrigation control simple, reliable, and accessible for farmers.
 
-The primary design philosophy focuses on:
+The primary design philosophy is to create an intuitive mobile interface that bridges physical robotics and IoT hardware with practical agricultural decision-making.
 
-* **Clarity & Readability** – Displaying critical sensor metrics and crop status in an easy-to-scan dashboard.
-* **Actionable Controls** – Providing quick, reliable access to manual overrides and watering schedules.
-* **Timely Feedback** – Delivering clear alerts and activity logs so farmers can respond quickly to changing environmental conditions.
-* **Hardware-Software Synergy** – Bridging physical robotics/IoT components with a clean, user-friendly mobile experience.
+The prototype focuses on the following principles:
+
+* **Simplicity** – Present sensor readings and water controls in a clean, easy-to-understand layout.
+* **Responsiveness** – Provide immediate visual feedback for manual overrides, watering schedules, and system alerts.
+* **Clarity** – Highlight critical crop conditions and cultivation needs without visual clutter.
+* **Hardware-Software Synergy** – Align mobile UI workflows smoothly with sensors, temperature controllers, and automated water pipe switches.
+* **Reliability** – Maintain clear activity logs and notification histories so farmers never miss key cultivation events.
+
+The goal is to create a practical smart agriculture UI prototype that balances usability, real-time monitoring, and automated control.
 
 ---
 
@@ -65,26 +60,30 @@ The primary design philosophy focuses on:
 
 **Status:** Completed (Academic Research UI Prototype)
 
-This project serves as the mobile UI/UX prototype for an academic robotics and smart agriculture research initiative and is ready for full hardware/IoT backend integration.
+Echo Touch serves as a complete mobile UI prototype for an academic robotics and smart agriculture research project, ready for live IoT hardware integration.
 
 ---
 
 ## Future Development
 
-Potential improvements and future enhancements for Echo Touch include:
+Future development of Echo Touch will focus on expanding real-time hardware connectivity and analytical capabilities while maintaining its clean mobile interface.
 
-* **Live IoT Cloud Integration** – Connecting the UI directly to live microcontrollers (such as Arduino or ESP32) via MQTT or REST APIs.
-* **Data Visualization & Charts** – Adding historical graphs for temperature, humidity, and water usage trends.
-* **Multi-Polyhouse Support** – Allowing farmers to monitor and control multiple cultivation zones from a single account.
-* **Predictive Crop Recommendations** – Integrating machine learning models to suggest optimal watering and climate adjustments.
+Potential improvements and development areas include:
+
+* **Live IoT Hardware Integration** – Connecting the Android UI directly to microcontroller boards and cloud telemetry streams.
+* **Historical Data Charts** – Adding visual graphs to track temperature, moisture, and water usage trends over time.
+* **Multi-Zone Polyhouse Support** – Allowing farmers to monitor and control multiple cultivation zones from a single interface.
+* **Custom Alert Thresholds** – Enabling configurable notification rules tailored to specific crop requirements.
+
+These improvements represent potential development directions and may evolve as the project progresses.
 
 ---
 
 ## Copyright & Ownership
 
-Echo Touch is an original personal/academic research project.
+Echo Touch is an original personal/academic development project created under the Bigmate brand .
 
-**Copyright © 2026 Swarnamali Dassanayake. All rights reserved.**
+**Copyright © 2026 Swarnamali Dassanayake. All rights reserved .**
 
 All rights to the project source code, design, implementation, and associated materials are reserved by the project owner.
 
@@ -94,11 +93,11 @@ No license is granted for copying, modifying, distributing, or using this projec
 
 ## Author
 
-**Swarnamali Dassanayake**  
-*BSc (Hons) in Software Engineering*
+**Swarnamali Dassanayake**   
+*BSc (Hons) in Software Engineering* 
 
-* **Portfolio:** [https://github.io](https://github.io)
-* **GitHub:** [https://github.com](https://github.com)
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **Portfolio:** [https://swarnamalidassanayake.github.io/swarnamali-portfolio/](https://swarnamalidassanayake.github.io/swarnamali-portfolio/) 
+* **GitHub:** [https://github.com/SwarnamaliDassanayake](https://github.com/SwarnamaliDassanayake) [0.1.5]
+* **LinkedIn:** [https://www.linkedin.com/in/swarnamali-dassanayake-b97639226/](https://www.linkedin.com/in/swarnamali-dassanayake-b97639226/) [0.1.6]
 
-*Designed and developed by Swarnamali Dassanayake | Bigmate*
+*Designed and developed by Swarnamali Dassanayake | Bigmate* 
