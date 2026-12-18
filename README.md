@@ -13,7 +13,7 @@ The project integrates an electronic hardware system—made up of temperature co
 A visual preview of this project, including available images and videos, can be explored through my official portfolio website.
 
 * **Portfolio:** [https://swarnamalidassanayake.github.io/swarnamali-portfolio/](https://swarnamalidassanayake.github.io/swarnamali-portfolio/) 
-* **Projects Category:** UI/UX & Frontend Design / Mobile Applications 
+* **Projects Category:** UI/UX & Frontend Design 
 
 Visitors can explore the available project images and video demonstrations through the Projects section of my portfolio.
 
